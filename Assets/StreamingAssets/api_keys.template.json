@@ -1,0 +1,9 @@
+{
+  "_README": "이 파일을 api_keys.json 으로 복사한 뒤 본인 키를 입력하세요. api_keys.json 은 .gitignore 처리되어 절대 커밋되지 않습니다.",
+
+  "DataGoKr_ServiceKey": "여기에_data.go.kr_에서_발급받은_인증키_붙여넣기",
+  "VWorld_ApiKey": "여기에_vworld.kr_에서_발급받은_키_붙여넣기",
+
+  "SGIS_ConsumerKey": "선택사항_SGIS_사용시에만",
+  "SGIS_ConsumerSecret": "선택사항_SGIS_사용시에만"
+}
